@@ -42,8 +42,8 @@
     {
       "name": "super-review",
       "repository": "https://github.com/Dankosik/super-review",
-      "version": "3.41.1",
-      "sha": "7f661159ae21ab7c7dcb7bfb264d92d297903f28",
+      "version": "3.41.3",
+      "sha": "418e3a5c5e14e62bfad2ef1099e6ad6e1d4f19a7",
       "description": "Independent readability and maintainability review for Go, TypeScript, Rust, and Java PRs or local source, with native Claude Code, Codex, and Cursor adapters.",
       "claudePath": "adapters/claude/plugin",
       "codexPath": "adapters/codex/super-review"
