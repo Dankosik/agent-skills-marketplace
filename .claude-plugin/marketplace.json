@@ -56,8 +56,8 @@
         "source": "git-subdir",
         "url": "https://github.com/Dankosik/super-review.git",
         "path": "adapters/claude/plugin",
-        "ref": "v3.41.0",
-        "sha": "5e8fdec36e9f69d24444313b1693b2fc12846bae"
+        "ref": "v3.41.1",
+        "sha": "7f661159ae21ab7c7dcb7bfb264d92d297903f28"
       },
       "description": "Independent readability and maintainability review for Go, TypeScript, Rust, and Java PRs or local source, with native Claude Code, Codex, and Cursor adapters.",
       "category": "development"
