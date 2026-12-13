@@ -66,8 +66,8 @@
         "source": "git-subdir",
         "url": "https://github.com/Dankosik/super-review.git",
         "path": "adapters/codex/super-review",
-        "ref": "v3.43.3",
-        "sha": "6a07824b2b5a76d8d6b7a712cb35772d57afc2e8"
+        "ref": "v3.43.4",
+        "sha": "90d9c7df7caf2e4e5e1b80d36ffdff41ededed75"
       },
       "policy": {
         "installation": "AVAILABLE",
